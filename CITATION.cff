@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the PPO+ paper."
+title: "PPO+: Enhancing proximal policy optimization"
+type: software
+version: 0.1.0
+date-released: 2026-07-13
+license: MIT
+repository-code: "https://github.com/kallel-mahdi/PPO-Plus"
+authors:
+  - family-names: Kallel
+    given-names: Mahdi
+  - family-names: Holgado-Alvarez
+    given-names: Jose-Luis
+  - family-names: Tosatto
+    given-names: Samuele
+  - family-names: "D'Eramo"
+    given-names: Carlo
+preferred-citation:
+  type: conference-paper
+  title: "PPO+: Enhancing proximal policy optimization"
+  year: 2026
+  collection-title: Reinforcement Learning Conference
+  authors:
+    - family-names: Kallel
+      given-names: Mahdi
+    - family-names: Holgado-Alvarez
+      given-names: Jose-Luis
+    - family-names: Tosatto
+      given-names: Samuele
+    - family-names: "D'Eramo"
+      given-names: Carlo
